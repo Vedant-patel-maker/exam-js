@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q1.	 Write a program that displays the elements of the array -->
+    <!-- const cars = ["BMW", "Volvo", "Mini"]; 
+     inside an ordered list (<ol>) using a for...of loop. -->
+
+<p id="demo"></p>
+
+<script>
+    let temp ="<ol>";
+    const cars = ["BMW","Volvo","Mini"];
+
+    for (const car of cars){
+
+        console.log("loop",car)
+
+        temp += "<li>" + car + "</li>"
+
+
+    }
+    temp+="</ol>";
+
+    document.getElementById("demo").innerHTML = temp;
+</script>
+
+</body>
+</html>
